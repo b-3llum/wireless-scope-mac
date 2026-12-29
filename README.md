@@ -1,5 +1,7 @@
 # Wireless Scope (native macOS / SwiftUI)
 
+> Part of the [**Wireless Scope suite**](https://github.com/b-3llum/wireless-scope-suite).
+
 A native Swift rebuild of the detection front end. Same job as the egui `wireless-scope`,
 but it reads Wi-Fi through **CoreWLAN** instead of parsing `system_profiler` text — so RSSI,
 noise, channel, band, width and security show real values with no permission, fixing the
